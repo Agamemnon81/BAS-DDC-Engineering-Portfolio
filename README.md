@@ -80,6 +80,21 @@ Location: `DDC_Sequences/AHU_Economizer_Project/`
 
 ---
 
+## Control Theory & Loop Tuning
+
+Practical HVAC control theory, DDC implementation, loop tuning, and commissioning strategies.
+
+### PI Control: Integral Initialization and Windup Management
+
+- Proportional-integral control fundamentals
+- Alerton VisualLogic Function 51
+- Integral startup (STUP) calculations
+- Integral windup prevention
+- HVAC commissioning and troubleshooting
+
+[View Engineering Article](./Control_Theory/PI_Loop_Tuning/README.md)
+---
+
 ## Contact
 LinkedIn: (add link)  
 Location: Oregon  
