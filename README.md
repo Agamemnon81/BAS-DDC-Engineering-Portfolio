@@ -1,100 +1,112 @@
-# BAS / DDC Engineering Portfolio  
-Michael Palmer  
+# BAS / DDC Controls Engineering Portfolio
 
-## Overview
-This repository showcases my work in:
-- DDC Logic Design (Alerton / BACnet systems)  
-- BAS Network Architecture  
-- Sequence of Operations Development  
-- BACnet Object & Priority Array Implementation  
-- Alarm Strategy Optimization  
-- Runtime & Trend Data Analysis (Python / SQL)
+**Michael Palmer**
 
-**Current focus:** Remote BAS Support & Programming  
-**Long-term progression:** Senior BAS Engineer → Smart Buildings Analyst → Energy Performance Analyst
+BAS Controls Programmer | HVAC Automation | DDC Logic Development | BACnet Integration
 
----
+## Professional Overview
 
-## Core Skill Areas
+I specialize in Building Automation Systems (BAS), Direct Digital Control (DDC) programming, HVAC control strategies, and building systems integration.
 
-### Controls & DDC
-- VisualLogic DDC programming
-- Alerton ACM / VLC configuration
-- BACnet object modeling
-- Priority array logic
-- Alarm latching & reset strategies
-- Runtime accumulation
+My work focuses on translating mechanical sequences of operation into reliable, efficient, and maintainable control systems. I am particularly interested in advanced control logic, system-level coordination, equipment optimization, and troubleshooting complex HVAC applications.
 
-### Networking
-- BACnet/IP & MS/TP architecture
-- RS-485 topology & addressing
-- VLAN fundamentals
-- Controller addressing schemes
-- Remote troubleshooting methodology
+**Current focus:** BAS Controls Programming and Systems Integration
 
-### Data & Optimization
-- Trend log analysis
-- SQL data querying
-- Python (Pandas / Matplotlib)
-- Runtime and efficiency analysis
-- Energy waste detection logic
+**Long-term career development:** Senior BAS Controls Engineering, Advanced DDC Programming, and Controls System Design.
 
----
+## Core Technical Competencies
 
-## Repository Structure
+### Controls Programming & Engineering
 
-### `DDC_Sequences/`
-Documented sequences with:
-- Problem statement
-- Sequence of operations
-- Logic explanation
-- Engineering decisions
-- Optimization opportunities
+- Alerton VisualLogic DDC programming
+- Global DDC and subroutine development
+- HVAC sequence of operations implementation
+- PI and PID control loop tuning
+- Equipment staging and demand-based control
+- BACnet object mapping and priority array implementation
+- Alarm management, scheduling, and trend configuration
+- Control logic simulation, validation, and troubleshooting
 
-### `BAS_Network_Architecture/`
-- Example network diagrams
-- Addressing strategies
-- MS/TP trunk planning
-- Troubleshooting flowcharts
+### HVAC Systems & Applications
 
-### `Trend_Data_Analysis/`
-- Sample anonymized BAS trend logs
-- Python notebooks
-- Runtime & energy analytics
-- Operational insights
+- Air handling units and economizer systems
+- VAV and dual-duct terminal units
+- Supply air temperature and static pressure reset
+- Airflow measurement and control
+- Boiler and chilled water plant controls
+- Heat recovery and geothermal systems
+- Occupancy-based control strategies
 
----
+### BAS Networking & Systems Integration
 
-## Portfolio Projects
+- Alerton Compass and VisualLogic
+- Alerton ACM, VLC, and VIP controllers
+- Tridium Niagara integration and graphics
+- BACnet/IP and BACnet MS/TP communication
+- Controller addressing and network configuration
+- RS-485 network troubleshooting
+- System commissioning and integration
 
-### Project 1 — AHU Economizer Optimization with Freeze Protection
-**What it demonstrates**
-- Fan start/stop with proof + alarm
-- Economizer enable/disable logic
-- PID mixed air control
-- Mechanical cooling integration
-- Freeze protection with latching reset
-- Runtime tracking
+### Controls Optimization & Troubleshooting
 
-Location: `DDC_Sequences/AHU_Economizer_Project/`
+- Control loop performance analysis
+- Equipment operating trend analysis
+- Energy efficiency optimization
+- Fault identification and diagnostic strategies
+- System performance validation
+- Python, SQL, and data visualization as supporting engineering tools
 
----
+## Portfolio Projects & Technical Documentation
 
-## Control Theory & Loop Tuning
+### DDC Sequences
 
-Practical HVAC control theory, DDC implementation, loop tuning, and commissioning strategies.
+Development and implementation of HVAC control sequences, including equipment operation, safeties, alarms, and optimization strategies.
 
-### PI Control: Integral Initialization and Windup Management
+**Featured project:** [AHU Economizer Optimization with Freeze Protection](./DDC_Sequences/AHU_Economizer_Project/)
 
-- Proportional-integral control fundamentals
-- Alerton VisualLogic Function 51
-- Integral startup (STUP) calculations
-- Integral windup prevention
-- HVAC commissioning and troubleshooting
+### Control Theory & Loop Tuning
 
-[View Engineering Article](./Control_Theory/PI_Loop_Tuning/README.md)
----
+Practical control theory, mathematical calculations, DDC implementation, and commissioning strategies for building automation applications.
 
+**Featured article:** [PI Control: Integral Initialization and Windup Management](./Control_Theory/PI_Loop_Tuning/README.md)
+
+### Global DDC & Subroutine Programming
+
+System-level control coordination, reusable subroutines, controller context, point mapping, and communication between global and equipment-level controllers.
+
+**Technical reference:** [DDC Subroutine Point Mapping](./BAS_DDC_GitHub_Portfolio_Reference.docx)
+
+### BAS Network Architecture
+
+BACnet network design, controller addressing, communication architecture, and systematic troubleshooting methods.
+
+[View BAS Network Architecture](./BAS_Network_Architecture/)
+
+### BAS Performance & Trend Analysis
+
+Application of operational data analysis to controls troubleshooting, energy efficiency, equipment performance, and system optimization.
+
+[View Trend Data Analysis](./Trend_Data_Analysis/)
+
+## Educational Background
+
+Portland Community College
+
+- AAS — Electronic Engineering Technology
+- AAS — Mechatronics, Robotics and Automation Engineering Technology
+- AAS — Renewable Energy Systems
+
+## Professional Development
+
+My continued professional development emphasizes advanced BAS programming, HVAC control engineering, system integration, and practical commissioning experience.
+
+This portfolio serves as an evolving collection of engineering projects, technical reference materials, control strategies, and professional development documentation.
+
+All examples are intended to demonstrate transferable engineering principles without disclosing proprietary or client-specific information.
+
+## Contact
+
+Location: Oregon, United States
 ## Contact
 LinkedIn: (add link)  
 Location: Oregon  
