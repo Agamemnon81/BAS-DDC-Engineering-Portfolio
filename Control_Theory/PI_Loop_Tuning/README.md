@@ -57,11 +57,11 @@ $$
 During normal operation, the documented integral update occurs once per second. A useful equivalent representation for fixed tuning parameters is:
 
 $$
-\Delta I = \operatorname{clip}(K_i e / 60,\;-IMX/60,\;IMX/60)
+\Delta I = \mathrm{clip}(K_i e / 60, -IMX/60, IMX/60)
 $$
 
 $$
-I_{new} = \operatorname{clip}(I_{prev} + \Delta I,\;-ILMT,\;ILMT)
+I_{new} = \mathrm{clip}(I_{prev} + \Delta I, -ILMT, ILMT)
 $$
 
 Here, `clip(x, lower, upper)` limits a value to the given range. This describes the accumulation and limiting behavior; it is not a claim about every controller's internal implementation or numeric precision. Actual equipment commands can also be affected by output limiting, reversal, scaling, enable logic and interlocks.
