@@ -107,7 +107,4 @@ All examples are intended to demonstrate transferable engineering principles wit
 ## Contact
 
 Location: Oregon, United States
-## Contact
-LinkedIn: (add link)  
-Location: Oregon  
-Open to remote BAS programming and smart building optimization roles.
+
